@@ -1,0 +1,572 @@
+﻿POLKA: THIRD-PARTY MATERIALS / ПОЛКА: МАТЕРИАЛЫ ДРУГИХ АВТОРОВ
+
+Steam, Epic Games, GOG and all game names, logos and covers are trademarks or works of their respective owners. Polka is not affiliated with or endorsed by them.
+Steam, Epic Games, GOG, названия, логотипы и обложки игр принадлежат их владельцам. Полка с ними не связана и ими не одобрена.
+
+==============================================================================
+Electron, Chromium
+==============================================================================
+
+See LICENSE.electron.txt and LICENSES.chromium.html next to this file.
+
+==============================================================================
+three.js
+==============================================================================
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+==============================================================================
+Onest (font)
+==============================================================================
+
+Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+Roboto Condensed (font)
+==============================================================================
+
+Copyright 2011 Google Inc. All Rights Reserved. RobotoCondensed-Italic[wght].ttf: Copyright 2011 Google Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+Forum (font)
+==============================================================================
+
+Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+==============================================================================
+Sounds / Звуки: CC0 1.0
+==============================================================================
+
+https://freesound.org/s/723364/ CrimsonGalaxies
+https://freesound.org/s/272424/ ryanharding95
+https://freesound.org/s/59809/ Runey
+https://freesound.org/s/455012/ jvdicke
+https://freesound.org/s/151216/ OwlStorm
+
+==============================================================================
+Store icons / Знаки магазинов
+==============================================================================
+
+Simple Icons, CC0 1.0, https://simpleicons.org
+Steam wordmark: https://www.vectorlogo.zone
+
+==============================================================================
+Wallpaper and materials / Обои и материалы: CC0 1.0
+==============================================================================
+
+Все картинки отданы авторами в общественное достояние (CC0 1.0): их можно свободно использовать и менять.
+Узоры обоев, openclipart.org (номер картинки на сайте):
+  damask 95785, daisy 247013, fans 263994, nouveau 237840, scroll 306024
+Материалы стен и досок, polyhaven.com (название на сайте):
+  redbrick red_brick, whitebrick whitewashed_brick, darkbrick dark_brick_wall, coffer dark_paneled_wood,
+  panels wooden_panels, barn и b_barn weathered_planks, pallet raw_plank_wall, herring herringbone_parquet,
+  slab concrete_slab_wall_02, clay patterned_clay_plaster, b_cherry lacquered_cherry_wood,
+  b_rosewood rosewood_veneer1, b_teak teak_veneer, b_zebra smoked_walnut_veneer
+Файлы с _n на конце: рельеф того же материала.
+Таблички шкафа plate_*: форма своя, отрисованы из материалов ambientcg.com (CC0): Metal007 (латунь), Metal036 (чёрный),
+  Metal009 (хром), Paper001 (бумага). Свет: polyhaven.com, studio_small_09.
+
+==============================================================================
+Floors, walls, fabrics / Полы, стены, ткани: CC0 1.0
+==============================================================================
+
+Полы, стены и ткани: Poly Haven, CC0, polyhaven.com/a/<имя файла>. Без хвоста цвет, _n рельеф.
+brick_floor_003
+broken_wall
+brown_planks_05
+castle_brick_07
+concrete_floor_worn_001
+curly_teddy_checkered
+curly_teddy_natural
+dark_wooden_planks
+diagonal_parquet
+dirty_carpet
+floor_tiles_06
+granite_tile
+herringbone_parquet
+interior_tiles
+laminate_floor_02
+laminate_floor_03
+long_white_tiles
+marble_01
+medieval_blocks_03
+moss_wood
+old_planks_02
+plank_flooring
+plank_flooring_04
+plaster_brick_pattern
+poly_wool_herringbone
+quatrefoil_jacquard_fabric
+red_plaster_weathered
+rubber_tiles
+scuba_suede
+slab_tiles
+square_floor
+stone_brick_wall_001
+stone_tiles_02
+synthetic_wood
+weathered_brown_planks
+white_rough_plaster
+wood_cabinet_worn_long
+wood_peeling_paint_weathered
+wood_planks_grey
+wool_boucle
+
+==============================================================================
+Lamps and frames / Светильники и рамки: CC0 1.0
+==============================================================================
+
+Модели и материалы отданы авторами в общественное достояние (CC0 1.0): их можно свободно использовать и менять.
+Модели, polyhaven.com (название на сайте). Упрощены и сжаты, картины из рамок вынуты:
+  lamp_chandelier Chandelier_01, lamp_candles Chandelier_03, lamp_lantern lantern_chandelier_01,
+  lamp_factory hanging_industrial_lamp, lamp_globe modern_ceiling_lamp_01, lamp_chinese chinese_chandelier,
+  lamp_diya brass_diya_lantern, frame_gilded fancy_picture_frame_01, frame_carved fancy_picture_frame_02,
+  frame_thin hanging_picture_frame_01, frame_wood hanging_picture_frame_02
+Окончания: .bin форма, _c цвет, _n рельеф, _r шероховатость и металл, _e свечение, t_ картинка для кнопки.
+
+==============================================================================
+Furniture, rugs, paintings / Мебель, ковры, картины: CC0 1.0
+==============================================================================
+
+Все вещи, ковры и картины со свободной лицензией CC0: можно брать куда угодно, в том числе за деньги.
+
+Модели: Poly Haven, polyhaven.com/a/<имя файла без .bin>
+fern_pot: fern_02 и planter_pot_clay, pachira_pot: pachira_aquatica_01 и planter_pot_clay.
+ArmChair_01
+GreenChair_01
+mid_century_lounge_chair
+modern_arm_chair_01
+Rockingchair_01
+BarberShopChair_01
+chinese_armchair
+Sofa_01
+sofa_02
+sofa_03
+painted_wooden_sofa
+Ottoman_01
+bar_chair_round_01
+metal_stool_01
+wooden_stool_01
+GothicCommode_01
+GothicCabinet_01
+vintage_cabinet_01
+vintage_wooden_drawer_01
+chinese_commode
+chinese_cabinet
+ClassicNightstand_01
+drawer_cabinet
+modern_wooden_cabinet
+painted_wooden_cabinet
+painted_wooden_cabinet_02
+painted_wooden_shelves
+wooden_bookshelf_worn
+wooden_display_shelves_01
+steel_frame_shelves_01
+steel_frame_shelves_03
+Shelf_01
+chinese_screen_panels
+treasure_chest
+wine_barrel_01
+vintage_suitcase
+ClassicConsole_01
+chinese_console_table
+chinese_tea_table
+gothic_coffee_table
+CoffeeTable_01
+coffee_table_round_01
+modern_coffee_table_01
+modern_coffee_table_02
+industrial_coffee_table
+side_table_01
+side_table_tall_01
+round_wooden_table_01
+WoodenTable_01
+metal_office_desk
+SchoolDesk_01
+potted_plant_01
+potted_plant_02
+potted_plant_04
+planter_box_01
+Television_01
+television_02
+gaming_console
+boombox
+cassette_player
+classic_laptop
+Camera_01
+vintage_video_camera
+wall_clock
+ornate_mirror_01
+dartboard
+vintage_telephone_wall_clock
+lifebuoy
+industrial_wall_sconce
+industrial_wall_lamp
+marble_bust_01
+horse_statue_01
+horse_head
+lion_head
+bull_head
+bronze_shark_statue
+bronze_whale_statue
+bronze_ray_statue
+concrete_cat_statue
+gothic_statue
+carved_wooden_elephant
+garden_gnome
+rubber_duck_toy
+vintage_grandfather_clock_01
+mantel_clock_01
+alarm_clock_01
+book_encyclopedia_set_01
+chess_set
+katana_stand_01
+antique_ceramic_vase_01
+ceramic_vase_01
+ceramic_vase_02
+ceramic_vase_03
+ceramic_vase_04
+brass_vase_01
+brass_vase_03
+brass_goblets
+wine_bottles_01
+wicker_basket_01
+seadogs_compass
+vintage_oil_lamp
+Lantern_01
+industrial_pipe_lamp
+desk_lamp_arm_01
+brass_candleholders
+wooden_candlestick
+
+Ковры и картины: Cleveland Museum of Art, Open Access, clevelandart.org
+rug_172571: Classical Turkish Carpet with the Lotto Pattern (clevelandart.org, номер 172571)
+rug_136909: Carpet (Kilim) (clevelandart.org, номер 136909)
+rug_124162: Prayer Rug (clevelandart.org, номер 124162)
+rug_166488: Turkmen Bag Face (clevelandart.org, номер 166488)
+rug_95575: Tent Wall Panel(?) (clevelandart.org, номер 95575)
+rug_97991: Hubbell Revival-Style Rug with Moki (Moqui) Stripes (clevelandart.org, номер 97991)
+rug_103616: Rug (clevelandart.org, номер 103616)
+rug_117291: Diamond Network Style Rug (clevelandart.org, номер 117291)
+rug_117289: Eyedazzler Style Rug (clevelandart.org, номер 117289)
+rug_103617: Wearing Blanket with Moki (Moqui) Stripes (clevelandart.org, номер 103617)
+rug_103850: Wearing Blanket (clevelandart.org, номер 103850)
+rug_103609: Rug (Woman's Wearing Blanket Style) (clevelandart.org, номер 103609)
+art_111654: Katsushika Hokusai (Japanese, 1760–1849). South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji (clevelandart.org, номер 111654)
+art_118800: Katsushika Hokusai (Japanese, 1760–1849). Rain Below the Mountain (from the series Thirty-six Views of Mt. Fuji) (clevelandart.org, номер 118800)
+art_95413: Katsushika Hokusai (Japanese, 1760–1849). Poem by Emperor Tenchi, from the series One Hundred Poems by One Hundred Poets Explained by the Nurse (clevelandart.org, номер 95413)
+art_103244: Utagawa Hiroshige (Japanese, 1797–1858). Sudden Shower over Shin-Ōhashi Bridge and Atake, from One Hundred Famous Views of Edo (clevelandart.org, номер 103244)
+art_120225: Utagawa Hiroshige (Japanese, 1797–1858). Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo (clevelandart.org, номер 120225)
+art_125249: Vincent van Gogh (Dutch, 1853–1890). The Large Plane Trees (Road Menders at Saint-Rémy) (clevelandart.org, номер 125249)
+art_135310: Vincent van Gogh (Dutch, 1853–1890). Two Poplars in the Alpilles near Saint-Rémy (clevelandart.org, номер 135310)
+art_136510: Claude Monet (French, 1840–1926). Water Lilies (Agapanthus) (clevelandart.org, номер 136510)
+art_95272: Claude Monet (French, 1840–1926). Gardener's House at Antibes (clevelandart.org, номер 95272)
+art_122351: Joseph Mallord William Turner (British, 1775–1851). The Burning of the Houses of Lords and Commons, 16 October 1834 (clevelandart.org, номер 122351)
+art_126769: Henri Rousseau (French, 1844–1910). Fight Between a Tiger and a Buffalo (clevelandart.org, номер 126769)
+art_127224: Albert Bierstadt (American, born Prussia [now Germany], 1830–1902). Mount Vesuvius at Midnight (clevelandart.org, номер 127224)
+art_141639: Frederic Edwin Church (American, 1826–1900). Twilight in the Wilderness (clevelandart.org, номер 141639)
+art_135185: Paul Cezanne (French, 1839–1906). Mount Sainte-Victoire (clevelandart.org, номер 135185)
+art_115067: Odilon Redon (French, 1840–1916). Vase of Flowers (clevelandart.org, номер 115067)
+art_136207: Ambrosius Bosschaert (Dutch, 1573–1621). Flowers in a Glass (clevelandart.org, номер 136207)
+art_137224: Bernardo Bellotto (Italian, 1721–1780). Piazza San Marco, Venice (clevelandart.org, номер 137224)
+art_110953: Gustave Courbet (French, 1819–1877). The Cliff at Étretat (clevelandart.org, номер 110953)
+art_106088: Winslow Homer (American, 1836–1910). Early Morning After a Storm at Sea (clevelandart.org, номер 106088)
+art_143234: Jacob van Ruisdael (Dutch, 1628/29–1682). Landscape with a Windmill (clevelandart.org, номер 143234)
+art_92937: George Bellows (American, 1882–1925). Stag at Sharkey's (clevelandart.org, номер 92937)
+art_121188: Pierre-Auguste Renoir (French, 1841–1919). Romaine Lacaux (clevelandart.org, номер 121188)
