@@ -8,6 +8,8 @@
 
 ### [Скачать Полку для Windows](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest)
 
+[![Скачиваний](https://img.shields.io/github/downloads/sleeeeeeeeeepwalking/Polka_Launcher/total?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&style=flat-square&color=f2a33a)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases) [![Версия](https://img.shields.io/github/v/release/sleeeeeeeeeepwalking/Polka_Launcher?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) [![Звёзд](https://img.shields.io/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/stargazers)
+
 ![Ночная комната](docs/img/ru-room.jpg)
 
 - **Своя комната.** Обои, пол, полка, свет, мебель, картины, 13 готовых комнат и случайная. Вещи ставятся мышью куда угодно.
@@ -54,6 +56,8 @@ Steam, Epic Games, GOG, названия, логотипы и обложки и�
 A game launcher for Windows 11 that puts your games on a shelf as disc cases. Polka finds Steam, Epic Games and GOG games by itself; add the rest with an `.exe` file or a shortcut. Polka is free and non-commercial.
 
 ### [Download Polka for Windows](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest)
+
+[![Downloads](https://img.shields.io/github/downloads/sleeeeeeeeeepwalking/Polka_Launcher/total?label=Downloads&style=flat-square&color=f2a33a)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases) [![Version](https://img.shields.io/github/v/release/sleeeeeeeeeepwalking/Polka_Launcher?label=Version&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) [![Stars](https://img.shields.io/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?label=Stars&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/stargazers)
 
 ![Night room](docs/img/en-room.jpg)
 
