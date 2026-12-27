@@ -1,99 +1,84 @@
-<img src="assets/icon.png" width="96" alt="">
+<p align="right"><b>Русский</b> · <a href="README.en.md">English</a></p>
 
-# Полка · Polka
+<p align="center"><img src="docs/img/ru-hero.jpg" alt="Полка"></p>
 
-**Русский** · [English](#english)
+<p align="center">Игровой лаунчер для Windows 11. Полка сама находит игры Steam, Epic Games и GOG<br>и ставит их на полку в комнате, которую вы собираете сами. Бесплатно и без рекламы.</p>
 
-Игровой лаунчер для Windows 11, в котором игры стоят на полке как коробки с дисками. Полка сама находит игры Steam, Epic Games и GOG, остальные добавляются файлом `.exe` или ярлыком. Полка бесплатная и некоммерческая.
+<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-Setup-3.30.0.exe"><img width="320" src="docs/img/ru-download.png" alt="Скачать Полку для Windows"></a></p>
 
-### [Скачать Полку для Windows](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest)
+<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">Без установки (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">Все версии</a> · <a href="#key">Обложки: как получить ключ</a></p>
 
-[![Скачиваний](https://img.shields.io/github/downloads/sleeeeeeeeeepwalking/Polka_Launcher/total?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&style=flat-square&color=f2a33a)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases) [![Версия](https://img.shields.io/github/v/release/sleeeeeeeeeepwalking/Polka_Launcher?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) [![Звёзд](https://img.shields.io/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/stargazers)
+<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases"><img height="24" alt="скачиваний" src="https://flat.badgen.net/github/assets-dl/sleeeeeeeeeepwalking/Polka_Launcher?color=f2a33a&labelColor=17181b&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest"><img height="24" alt="версия" src="https://flat.badgen.net/github/release/sleeeeeeeeeepwalking/Polka_Launcher?color=2f4a8a&labelColor=17181b&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/stargazers"><img height="24" alt="звёзд" src="https://flat.badgen.net/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?color=2f4a8a&labelColor=17181b&label=%D0%B7%D0%B2%D1%91%D0%B7%D0%B4"></a></p>
 
-![Ночная комната](docs/img/ru-room.jpg)
+<br>
 
-- **Своя комната.** Обои, пол, полка, свет, мебель, картины, 13 готовых комнат и случайная. Вещи ставятся мышью куда угодно.
-- **Диски.** Коробку можно взять в руки, покрутить и открыть. При запуске диск раскручивается.
-- **Вся полка.** Шкаф со всей библиотекой, с поиском и порядком по цвету. Нескачанное из Steam ставится одной кнопкой.
-- **Новые игры в плёнке.** Перед первым запуском бокс нужно распаковать.
-- Время в игре, оценки, избранное, геймпад, русский и английский языки.
+<table>
+<tr><td width="50%" valign="top"><img src="docs/img/ru-room.jpg" alt="Своя комната"><h3>Своя комната</h3><p>Обои, пол, свет, мебель и картины. Вещи ставятся мышью куда угодно.</p></td><td width="50%" valign="top"><img src="docs/img/ru-discs.jpg" alt="Игры как диски"><h3>Игры как диски</h3><p>Коробку можно взять в руки, покрутить и открыть. При запуске диск раскручивается.</p></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/img/ru-cabinet.jpg" alt="Вся библиотека в шкафу"><h3>Вся библиотека в шкафу</h3><p>Поиск, порядок по цвету, время в игре. Нескачанное из Steam ставится одной кнопкой.</p></td><td width="50%" valign="top"><img src="docs/img/ru-build.jpg" alt="Обустройство"><h3>Обустройство</h3><p>Каталог мебели, ламп, рамок и мелочей. Новые игры приходят в плёнке, её нужно снять.</p></td></tr>
+</table>
 
-| | |
-|---|---|
-| ![Диски](docs/img/ru-discs.jpg) | ![Вся полка](docs/img/ru-cabinet.jpg) |
-| ![Приветствие](docs/img/ru-welcome.jpg) | ![Обустройство](docs/img/ru-build.jpg) |
+## 13 готовых комнат, остальное ваше
 
-Игры на картинках выдуманные.
+Выберите комнату при первом запуске и меняйте в ней любую часть.
+
+<img src="docs/img/ru-rooms.jpg" alt="13 готовых комнат, остальное ваше">
+
+<sub>Игры на картинках выдуманные.</sub>
 
 ## Установка
 
-1. Скачайте `Polka-Setup-3.30.0.exe` со [страницы выпуска](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) и откройте. Права администратора не нужны.
-2. Windows может показать синее окно «Система Windows защитила ваш компьютер»: у Полки пока нет платной цифровой подписи. Нажмите «Подробнее», затем «Выполнить в любом случае». Проверить, что файл настоящий, можно по контрольной сумме из описания выпуска.
+1. Скачайте [Polka-Setup-3.30.0.exe](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-Setup-3.30.0.exe) и откройте. Права администратора не нужны.
+2. Если Windows покажет синее окно «Система Windows защитила ваш компьютер», нажмите «Подробнее», затем «Выполнить в любом случае». У Полки пока нет платной цифровой подписи. Контрольные суммы файлов есть [на странице выпуска](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest).
 3. Полка найдёт игры сама и предложит выбрать комнату.
 
-Без установки: распакуйте `Polka-3.30.0-win.zip` и откройте `Polka.exe`.
+Нужны Windows 11 (64 бита) и около 500 МБ места. На слабом компьютере включите в настройках «Беречь видеокарту».
 
-Нужны Windows 11 (64 бита) и около 500 МБ места. Видеокарта желательна, но Полка откроется и без неё. На слабом компьютере включите в настройках «Беречь видеокарту».
+<a name="key"></a>
+## Обложки: как получить ключ SteamGridDB
 
-Удаление: «Параметры», «Приложения», Polka. Комната и библиотека останутся в `%APPDATA%\Polka`, эту папку можно удалить вручную. Сами игры Полка не трогает.
+Ключ нужен, чтобы искать обложки, логотипы и плакаты на сайте [SteamGridDB](https://www.steamgriddb.com/). Он бесплатный. Без него Полка тоже работает, а ключ от самого Steam ей не нужен.
 
-## Что Полка отправляет в интернет
+1. Откройте [страницу входа SteamGridDB](https://www.steamgriddb.com/login) и нажмите **Login via Steam**. Пароль вводите только на сайте Steam: в адресе должно быть `steamcommunity.com`.
+2. Откройте раздел [Preferences → API](https://www.steamgriddb.com/profile/preferences/api).
+3. Создайте ключ, если его там ещё нет, и скопируйте его.
+4. В Полке откройте **Настройки → Обложки**, вставьте ключ и нажмите **Добавить**.
+
+Обложки начнут загружаться сами. Ключ никому не показывайте: он личный. Удалить его из Полки можно там же, в настройках.
+
+## Вопросы
+
+<details>
+<summary><b>Что Полка отправляет в интернет</b></summary>
+<br>
 
 У Полки нет своего сервера, учётных записей, рекламы и слежки. Пароль от Steam она не спрашивает.
 
 - **В магазин Steam** уходят номера игр Steam и названия игр Epic и GOG, чтобы получить обложки и описания. Отключается в настройках.
 - **В SteamGridDB**, только если вы добавили свой ключ, уходят названия игр, их номера в Steam и то, что вы набрали в поиске. Ключ хранится зашифрованным средствами Windows.
 - Журнал сбоев лежит на вашем компьютере (`%APPDATA%\Polka\polka.log`) и никуда не отправляется.
+</details>
 
-## Авторы и знаки
+<details>
+<summary><b>Как обновить Полку</b></summary>
+<br>
 
-Steam, Epic Games, GOG, названия, логотипы и обложки игр принадлежат их владельцам, Полка с ними не связана. Модели, материалы, картины, звуки и шрифты со свободными лицензиями, полный список в [THIRD-PARTY.txt](THIRD-PARTY.txt).
+Скачайте новую версию и установите поверх старой. Комната и библиотека сохранятся.
+</details>
+
+<details>
+<summary><b>Как удалить Полку</b></summary>
+<br>
+
+«Параметры», «Приложения», Polka. Комната и библиотека останутся в `%APPDATA%\Polka`, эту папку можно удалить вручную. Сами игры Полка не трогает.
+</details>
+
+<details>
+<summary><b>Нашли ошибку или есть идея</b></summary>
+<br>
+
+[Напишите сюда](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/issues/new). Лучше сразу со снимком экрана.
+</details>
 
 ---
 
-# English
-
-A game launcher for Windows 11 that puts your games on a shelf as disc cases. Polka finds Steam, Epic Games and GOG games by itself; add the rest with an `.exe` file or a shortcut. Polka is free and non-commercial.
-
-### [Download Polka for Windows](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest)
-
-[![Downloads](https://img.shields.io/github/downloads/sleeeeeeeeeepwalking/Polka_Launcher/total?label=Downloads&style=flat-square&color=f2a33a)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases) [![Version](https://img.shields.io/github/v/release/sleeeeeeeeeepwalking/Polka_Launcher?label=Version&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) [![Stars](https://img.shields.io/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?label=Stars&style=flat-square&color=2b3a40)](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/stargazers)
-
-![Night room](docs/img/en-room.jpg)
-
-- **Your own room.** Wallpaper, floor, shelf, lights, furniture, paintings, 13 ready-made rooms and a random one. Put things anywhere with the mouse.
-- **Discs.** Pick up a case, turn it around and open it. The disc spins up when you press Play.
-- **All games.** A cabinet with your whole library, with search and sorting by color. Install Steam games you have not downloaded yet with one button.
-- **New games come wrapped.** Unwrap the case before the first launch.
-- Play time, ratings, favorites, gamepad support, English and Russian.
-
-| | |
-|---|---|
-| ![Discs](docs/img/en-discs.jpg) | ![All games](docs/img/en-cabinet.jpg) |
-| ![Welcome](docs/img/en-welcome.jpg) | ![Furnishing](docs/img/en-build.jpg) |
-
-The games in the pictures are made up.
-
-## Install
-
-1. Download `Polka-Setup-3.30.0.exe` from the [release page](https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest) and open it. No administrator rights needed.
-2. Windows may show a blue “Windows protected your PC” window, because Polka does not have a paid digital signature yet. Click “More info”, then “Run anyway”. You can check that the file is genuine with the checksum in the release notes.
-3. Polka finds your games and lets you pick a room.
-
-Without installing: unpack `Polka-3.30.0-win.zip` and open `Polka.exe`.
-
-You need Windows 11 (64-bit) and about 500 MB of space. A graphics card is recommended, but Polka opens without one. On a slow computer, turn on “Go easy on the graphics card” in Settings.
-
-To uninstall: Settings, Apps, Polka. Your room and library stay in `%APPDATA%\Polka`; you can delete that folder yourself. Polka never touches the games.
-
-## What Polka sends to the internet
-
-Polka has no server of its own, no accounts, no ads and no tracking. It never asks for your Steam password.
-
-- **The Steam store** receives Steam game numbers and the titles of Epic and GOG games, to get covers and descriptions. You can turn this off in Settings.
-- **SteamGridDB**, only if you add your own key, receives game titles, their Steam numbers and what you type in the search. The key is stored encrypted by Windows.
-- The crash log stays on your computer (`%APPDATA%\Polka\polka.log`) and is never sent.
-
-## Credits and trademarks
-
-Steam, Epic Games, GOG and all game names, logos and covers belong to their owners. Polka is not affiliated with them. Models, materials, paintings, sounds and fonts come under free licenses; the full list is in [THIRD-PARTY.txt](THIRD-PARTY.txt).
+<sub>Steam, Epic Games, GOG, названия, логотипы и обложки игр принадлежат их владельцам, Полка с ними не связана. Модели, материалы, картины, звуки и шрифты со свободными лицензиями: <a href="THIRD-PARTY.txt">полный список</a>.</sub>
