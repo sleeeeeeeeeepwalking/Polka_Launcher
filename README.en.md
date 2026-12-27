@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-Setup-3.30.0.exe"><img width="320" src="docs/img/en-download.png" alt="Download Polka for Windows"></a></p>
 
-<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">No installation (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">All versions</a> · <a href="#key">Covers: how to get a key</a></p>
+<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">No installation (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">All versions</a> · <a href="#key">Covers: how to get a key</a> · <a href="#support">Support Polka</a></p>
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases"><img height="24" alt="downloads" src="https://flat.badgen.net/github/assets-dl/sleeeeeeeeeepwalking/Polka_Launcher?color=f2a33a&labelColor=17181b&label=downloads"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest"><img height="24" alt="version" src="https://flat.badgen.net/badge/version/3.30.0/2f4a8a?labelColor=17181b"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher"><img height="24" alt="stars" src="https://flat.badgen.net/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?color=2f4a8a&labelColor=17181b&label=stars"></a></p>
 
@@ -44,6 +44,13 @@ The key lets Polka look for covers, logos and posters on [SteamGridDB](https://w
 4. In Polka, open **Settings → Covers**, paste the key and click **Add**.
 
 Covers start downloading by themselves. Do not show the key to anyone: it is personal. You can remove it from Polka in the same place.
+
+<a name="support"></a>
+## Support Polka
+
+<p align="center">Polka is free, with every feature open to everyone.<br>If you like it, you can support its development with any amount.</p>
+
+<p align="center"><a href="https://pay.cloudtips.ru/p/6ec08381"><img width="320" src="docs/img/en-donate.png" alt="Support Polka"></a></p>
 
 ## Questions
 

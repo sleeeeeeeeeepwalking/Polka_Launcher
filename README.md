@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-Setup-3.30.0.exe"><img width="320" src="docs/img/ru-download.png" alt="Скачать Полку для Windows"></a></p>
 
-<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">Без установки (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">Все версии</a> · <a href="#key">Обложки: как получить ключ</a></p>
+<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">Без установки (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">Все версии</a> · <a href="#key">Обложки: как получить ключ</a> · <a href="#support">Поддержать Полку</a></p>
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases"><img height="24" alt="скачиваний" src="https://flat.badgen.net/github/assets-dl/sleeeeeeeeeepwalking/Polka_Launcher?color=f2a33a&labelColor=17181b&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest"><img height="24" alt="версия" src="https://flat.badgen.net/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/3.30.0/2f4a8a?labelColor=17181b"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher"><img height="24" alt="звёзд" src="https://flat.badgen.net/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?color=2f4a8a&labelColor=17181b&label=%D0%B7%D0%B2%D1%91%D0%B7%D0%B4"></a></p>
 
@@ -44,6 +44,13 @@
 4. В Полке откройте **Настройки → Обложки**, вставьте ключ и нажмите **Добавить**.
 
 Обложки начнут загружаться сами. Ключ никому не показывайте: он личный. Удалить его из Полки можно там же, в настройках.
+
+<a name="support"></a>
+## Поддержать Полку
+
+<p align="center">Полка бесплатная, и все возможности открыты каждому.<br>Если она вам понравилась, можно поддержать разработку любой суммой.</p>
+
+<p align="center"><a href="https://pay.cloudtips.ru/p/6ec08381"><img width="320" src="docs/img/ru-donate.png" alt="Поддержать Полку"></a></p>
 
 ## Вопросы
 
