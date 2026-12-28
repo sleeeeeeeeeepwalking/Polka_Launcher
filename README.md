@@ -1,12 +1,12 @@
 <p align="right"><b>Русский</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><img src="docs/img/ru-hero.jpg" alt="Полка"></p>
+<p align="center"><a href="https://sleeeeeeeeeepwalking.github.io/Polka_Launcher/?lang=ru"><img src="docs/img/ru-hero.jpg" alt="Полка"></a></p>
 
 <p align="center">Игровой лаунчер для Windows 11. Полка сама находит игры Steam, Epic Games и GOG<br>и ставит их на полку в комнате, которую вы собираете сами. Бесплатно и без рекламы.</p>
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-Setup-3.30.0.exe"><img width="320" src="docs/img/ru-download.png" alt="Скачать Полку для Windows"></a></p>
 
-<p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">Без установки (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">Все версии</a> · <a href="#key">Обложки: как получить ключ</a> · <a href="#support">Поддержать Полку</a></p>
+<p align="center"><a href="https://sleeeeeeeeeepwalking.github.io/Polka_Launcher/?lang=ru"><b>Сайт Полки</b></a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/download/v3.30.0/Polka-3.30.0-win.zip">Без установки (zip)</a> · <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases">Все версии</a> · <a href="#key">Обложки: как получить ключ</a> · <a href="#support">Поддержать Полку</a></p>
 
 <p align="center"><a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases"><img height="24" alt="скачиваний" src="https://flat.badgen.net/github/assets-dl/sleeeeeeeeeepwalking/Polka_Launcher?color=f2a33a&labelColor=17181b&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher/releases/latest"><img height="24" alt="версия" src="https://flat.badgen.net/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F/3.30.0/2f4a8a?labelColor=17181b"></a> <a href="https://github.com/sleeeeeeeeeepwalking/Polka_Launcher"><img height="24" alt="звёзд" src="https://flat.badgen.net/github/stars/sleeeeeeeeeepwalking/Polka_Launcher?color=2f4a8a&labelColor=17181b&label=%D0%B7%D0%B2%D1%91%D0%B7%D0%B4"></a></p>
 
